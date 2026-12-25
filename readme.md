@@ -11,6 +11,7 @@ I'm Mahmood Hassan, a Senior Web Developer with extensive experience in building
 
 # My Contribution
 ![](./images/github-user-contribution.svg)
+[![Starred on StarSwap](https://www.fenriryt.me/badge/mah11-dot-ui)](https://www.fenriryt.me/u/mah11-dot-ui?ref=badge)
 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=mah11-dot-ui&theme=github_dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
